@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اعلامي</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #0A1929, #1565C0, #0A1929);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+        }
+        .logo {
+            font-size: 80px;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 40px;
+            color: #FFC107;
+            margin-bottom: 20px;
+        }
+        .description {
+            text-align: right;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            line-height: 2;
+            color: #ddd;
+            font-size: 15px;
+        }
+        .download-btn {
+            display: inline-block;
+            background: #FFC107;
+            color: #0A1929;
+            padding: 18px 50px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 50px;
+            text-decoration: none;
+            margin: 15px 0;
+            box-shadow: 0 5px 25px rgba(255,193,7,0.4);
+            transition: 0.3s;
+        }
+        .download-btn:hover {
+            background: #FFD54F;
+            transform: scale(1.05);
+        }
+        .footer {
+            margin-top: 25px;
+            color: #aaa;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🎤</div>
+        <h1>اعلامي</h1>
+
+        <div class="description">
+            تطبيق تعليمي تفاعلي يستهدف طلبة الإعلام بكافة تخصصاتهم.<br><br>
+            يحتوي التطبيق على مجموعة متنوعة من الأسئلة الإعلامية التي تغطي الإعلام الليبي والعربي والعالمي،
+            بالإضافة إلى أسئلة ثقافية عامة مع شرح مفصل لكل إجابة.<br><br>
+            يقدم التطبيق عدة أقسام مميزة منها تحدي "أنت وصاحبك" للعب الجماعي،
+            و"الغلطة القاتلة" للأسئلة الصعبة، ومغامرة "جزيرة بارنج" التفاعلية،
+            ولعبة "دودة العملات" اليومية، وقسم "قصتنا" لبناء قصة جماعية.<br><br>
+            كما يحتوي على متجر للمساعدات ونظام عملات وأوسمة تحفيزية،
+            وقسم لأذكار الامتحان، وشرح لتخصصات الإعلام، وطرق عالمية للدراسة،
+            ونصائح ذهبية للمتفوقين.
+        </div>
+
+        <a href="app-release.apk" class="download-btn" download>⬇️ تحميل التطبيق</a>
+
+        <div class="footer">
+            المطور: عبد السلام عبد الفتاح<br>
+            تحت إشراف: أ. رقية عيسى
+        </div>
+    </div>
+</body>
+</html>
